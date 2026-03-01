@@ -1,0 +1,295 @@
+# <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verma Welding Works | Since 2000</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+header {
+    background:#0B1F3A;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1 {
+    margin:0;
+}
+
+nav {
+    background:#111;
+    padding:10px;
+    text-align:center;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.hero {
+    background:url('https://images.unsplash.com/photo-1581091870627-3d1f3b06e2a5') center/cover;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2 {
+    font-size:40px;
+}
+
+.btn {
+    background:#FF6A00;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section {
+    padding:50px 20px;
+    text-align:center;
+}
+
+.services {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.box {
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img {
+    width:100%;
+    border-radius:10px;
+}
+
+footer {
+    background:#0B1F3A;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp {
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:20px;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Verma Welding Works</h1>
+<p>Strong Foundations. Trusted Since 2000.</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Expert Welding & Fabrication Services</h2>
+<p>Iron | Steel | Aluminium | PVC</p>
+<br>
+<a href="#contact" class="btn">Get Free Quote</a>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+Established in 2000 at Talab, Opposite Janana Park, Reasi (J&K),
+Verma Welding Works was founded by Shri Jai Ram Verma Ji.
+With over 25+ years of experience, we provide high-quality
+Iron, Steel, Aluminium and PVC fabrication services.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+
+<div class="box">
+<h3>Iron Gates & Windows</h3>
+<p>Modern & Traditional Strong Designs</p>
+</div>
+
+<div class="box">
+<h3>Rolling Shutters</h3>
+<p>Heavy-duty shutters for shops & homes</p>
+</div>
+
+<div class="box">
+<h3>Steel & Aluminium Work</h3>
+<p>Custom fabrication solutions</p>
+</div>
+
+<div class="box">
+<h3>PVC & Fibre Sheets</h3>
+<p>Wall & Ceiling Installation</p>
+</div>
+
+<div class="box">
+<h3>Swings (Jhulas)</h3>
+<p>Strong & Stylish Swing Designs</p>
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Work Gallery</h2>
+
+<div class="gallery">
+
+<!-- REPLACE THESE IMAGES WITH YOUR REAL WORK PHOTOS -->
+<img src="gate.jpg" alt="Iron Gate Work">
+<img src="shutter.jpg" alt="Rolling Shutter Work">
+<img src="window.jpg" alt="Window Work">
+<img src="swing.jpg" alt="Swing Work">
+
+</div>
+
+<p>⚠️ To add real photos: Put your images in the same folder as this file and rename them gate.jpg, shutter.jpg, etc.</p>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<p><strong>Address:</strong> Talab, Opposite Janana Park, Reasi, J&K</p>
+<p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+
+<br>
+
+<!-- GOOGLE MAP (Replace link with your real map link) -->
+<iframe 
+src="https://www.google.com/maps" 
+width="100%" 
+height="250" 
+style="border:0;" 
+allowfullscreen="" 
+loading="lazy">
+</iframe>
+
+</section>
+
+<footer>
+<p>© 2026 Verma Welding Works | Founded by Shri Jai Ram Verma Ji | Since 2000</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/91XXXXXXXXXX" class="whatsapp">W</a>
+
+</body>
+</html> workflow will build and push a node.js application to an Azure Web App when a commit is pushed to your default branch.
+#
+# This workflow assumes you have already created the target Azure App Service web app.
+# For instructions see https://docs.microsoft.com/en-us/azure/app-service/quickstart-nodejs?tabs=linux&pivots=development-environment-cli
+#
+# To configure this workflow:
+#
+# 1. Download the Publish Profile for your Azure Web App. You can download this file from the Overview page of your Web App in the Azure Portal.
+#    For more information: https://docs.microsoft.com/en-us/azure/app-service/deploy-github-actions?tabs=applevel#generate-deployment-credentials
+#
+# 2. Create a secret in your repository named AZURE_WEBAPP_PUBLISH_PROFILE, paste the publish profile contents as the value of the secret.
+#    For instructions on obtaining the publish profile see: https://docs.microsoft.com/azure/app-service/deploy-github-actions#configure-the-github-secret
+#
+# 3. Change the value for the AZURE_WEBAPP_NAME. Optionally, change the AZURE_WEBAPP_PACKAGE_PATH and NODE_VERSION environment variables below.
+#
+# For more information on GitHub Actions for Azure: https://github.com/Azure/Actions
+# For more information on the Azure Web Apps Deploy action: https://github.com/Azure/webapps-deploy
+# For more samples to get started with GitHub Action workflows to deploy to Azure: https://github.com/Azure/actions-workflow-samples
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+env:
+  AZURE_WEBAPP_NAME: your-app-name    # set this to your application's name
+  AZURE_WEBAPP_PACKAGE_PATH: '.'      # set this to the path to your web app project, defaults to the repository root
+  NODE_VERSION: '20.x'                # set this to the node version to use
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ env.NODE_VERSION }}
+        cache: 'npm'
+
+    - name: npm install, build, and test
+      run: |
+        npm install
+        npm run build --if-present
+        npm run test --if-present
+
+    - name: Upload artifact for deployment job
+      uses: actions/upload-artifact@v4
+      with:
+        name: node-app
+        path: .
+
+  deploy:
+    permissions:
+      contents: none
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: 'Development'
+      url: ${{ steps.deploy-to-webapp.outputs.webapp-url }}
+
+    steps:
+    - name: Download artifact from build job
+      uses: actions/download-artifact@v4
+      with:
+        name: node-app
+
+    - name: 'Deploy to Azure WebApp'
+      id: deploy-to-webapp
+      uses: azure/webapps-deploy@v2
+      with:
+        app-name: ${{ env.AZURE_WEBAPP_NAME }}
+        publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+        package: ${{ env.AZURE_WEBAPP_PACKAGE_PATH }}
+
